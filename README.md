@@ -16,9 +16,12 @@ the E0 "Foundations" scaffold will be created here only after the planning gates
 - No secrets, credentials, customer data or private repository contents. Ever.
 - No production merge/deploy automation until the human gates are approved.
 - Small changes, trunk-based flow, pull requests, required checks.
-- **Visibility note:** this repository is currently **private** on GitHub Free, so server-side branch protection is
-  not available until it is made public or the account is upgraded. Until then, protection is procedural: no direct
-  pushes to `main`, PR-only merges, human review.
+- **Visibility:** this repository is **public** (owner decision, 2026-11-29), so GitHub Free branch protection and
+  rulesets are available at zero cost. Do not commit secrets, customer data, private repository contents or
+  credentials: assume every commit is world-readable.
+- **Protection:** `main` is protected by the `protect-main` ruleset (pull request required, force-push and deletion
+  blocked, no bypass). Required status checks are added at E0 when the first CI workflow exists — a required check
+  that no workflow produces would block every merge.
 
 ## Where things will go (E0, not yet created)
 
